@@ -17,12 +17,9 @@
     </cargoProject>
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="2268c769-96bb-4645-a0b2-2a826b3c14e4" name="Changes" comment="add grp survey driver bin">
-      <change beforePath="$PROJECT_DIR$/../distribute.fish" beforeDir="false" afterPath="$PROJECT_DIR$/../distribute.fish" afterDir="false" />
+    <list default="true" id="2268c769-96bb-4645-a0b2-2a826b3c14e4" name="Changes" comment="add grp survey runner script">
+      <change afterPath="$PROJECT_DIR$/../py_home/insert_grp.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/driver/src/bin/1_5million.rs" beforeDir="false" afterPath="$PROJECT_DIR$/driver/src/bin/1_5million.rs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/driver/src/bin/grp_survey.rs" beforeDir="false" afterPath="$PROJECT_DIR$/driver/src/bin/grp_survey.rs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/playground/src/bin/hash.rs" beforeDir="false" afterPath="$PROJECT_DIR$/playground/src/bin/hash.rs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -30,7 +27,7 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="61" />
+    <option name="cachedIndexableFilesCount" value="63" />
     <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
   </component>
   <component name="ExecutionTargetManager" SELECTED_TARGET="RsBuildProfile:dev" />
@@ -373,7 +370,8 @@
     <MESSAGE value="add grp slot module" />
     <MESSAGE value="add grp rack module&#10;&#10;can't compiled" />
     <MESSAGE value="add grp survey driver bin" />
-    <option name="LAST_COMMIT_MESSAGE" value="add grp survey driver bin" />
+    <MESSAGE value="add grp survey runner script" />
+    <option name="LAST_COMMIT_MESSAGE" value="add grp survey runner script" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
