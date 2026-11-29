@@ -17,9 +17,10 @@
     </cargoProject>
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="2268c769-96bb-4645-a0b2-2a826b3c14e4" name="Changes" comment="add grp survey runner script">
+    <list default="true" id="2268c769-96bb-4645-a0b2-2a826b3c14e4" name="Changes" comment="add grp survey iteration arg">
+      <change afterPath="$PROJECT_DIR$/driver/src/bin/no_overlap.rs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/driver/src/bin/grp_survey.rs" beforeDir="false" afterPath="$PROJECT_DIR$/driver/src/bin/grp_survey.rs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run_grp.fish" beforeDir="false" afterPath="$PROJECT_DIR$/run_grp.fish" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -54,61 +55,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="0.007289320246381305" />
-      <entry key="MS500" value="0.3739076580665024" />
-      <entry key="S2" value="0.9456067486052565" />
-      <entry key="S5" value="1.9554657478015878" />
-      <entry key="S10" value="3.7515073806098913" />
-      <entry key="S30" value="8.558568890662622" />
-      <entry key="S60" value="12.947217960446702" />
-      <entry key="M2" value="21.19936952936368" />
-      <entry key="M5" value="44.39238940803666" />
-      <entry key="M10" value="71.4021916552646" />
-      <entry key="M15" value="89.0514950750305" />
-      <entry key="M30" value="127.13259847340635" />
-      <entry key="H1" value="225.31130471662763" />
-      <entry key="H2" value="513.8880666180876" />
-      <entry key="H4" value="1140.7061189338233" />
-      <entry key="D1" value="3673.7619354750905" />
-      <entry key="W1" value="4851.352598042533" />
+      <entry key="MS100" value="1.0000925138472558" />
+      <entry key="MS500" value="1.1756367938857495" />
+      <entry key="S2" value="2.3411137231549835" />
+      <entry key="S5" value="3.8203615119231626" />
+      <entry key="S10" value="4.957393642367888" />
+      <entry key="S30" value="6.458874839128903" />
+      <entry key="S60" value="8.49803656040112" />
+      <entry key="M2" value="12.971299786305577" />
+      <entry key="M5" value="22.67343866776692" />
+      <entry key="M10" value="41.46525183606477" />
+      <entry key="M15" value="62.085198611533" />
+      <entry key="M30" value="114.88760316580928" />
+      <entry key="H1" value="218.72455276610432" />
+      <entry key="H2" value="496.1225029005272" />
+      <entry key="H4" value="1112.448077696338" />
+      <entry key="D1" value="3690.6188649536202" />
+      <entry key="W1" value="4912.0969539587795" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000088985395035" />
-      <entry key="S2" value="1.0546270623507359" />
-      <entry key="S5" value="1.3234424576046167" />
-      <entry key="S10" value="1.6897110307145475" />
-      <entry key="S30" value="2.6216970460527653" />
-      <entry key="S60" value="3.356430841943101" />
-      <entry key="M2" value="4.468205602096134" />
-      <entry key="M5" value="8.155065962168692" />
-      <entry key="M10" value="13.790072155580889" />
-      <entry key="M15" value="18.4476416169196" />
-      <entry key="M30" value="30.36367251445463" />
-      <entry key="H1" value="61.33455540105388" />
-      <entry key="H2" value="149.21651531209582" />
-      <entry key="H4" value="346.81420158159284" />
-      <entry key="D1" value="1216.5717058189314" />
-      <entry key="W1" value="1637.284573071322" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="7.018595488159667E-67" />
+      <entry key="S2" value="2.896226597089911E-17" />
+      <entry key="S5" value="2.575456242296805E-7" />
+      <entry key="S10" value="6.67754819162854E-4" />
+      <entry key="S30" value="0.20002220417252828" />
+      <entry key="S60" value="1.0287464895073275" />
+      <entry key="M2" value="2.5617911774181423" />
+      <entry key="M5" value="5.100773907281702" />
+      <entry key="M10" value="9.233780579701525" />
+      <entry key="M15" value="13.882158820193721" />
+      <entry key="M30" value="27.258397565292505" />
+      <entry key="H1" value="57.42843691812442" />
+      <entry key="H2" value="140.65369746449858" />
+      <entry key="H4" value="333.7839486453664" />
+      <entry key="D1" value="1215.6806292007032" />
+      <entry key="W1" value="1650.8293593323103" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.008246154339431188" />
-      <entry key="MS500" value="0.5656424428112223" />
-      <entry key="S2" value="1.6085135761477343" />
-      <entry key="S5" value="2.982355067258971" />
-      <entry key="S10" value="5.172913396244832" />
-      <entry key="S30" value="10.99900266169612" />
-      <entry key="S60" value="16.178802825856827" />
-      <entry key="M2" value="25.577935626341247" />
-      <entry key="M5" value="52.48413052949918" />
-      <entry key="M10" value="85.14300375572702" />
-      <entry key="M15" value="107.45663225233609" />
-      <entry key="M30" value="157.46160394642345" />
-      <entry key="H1" value="286.6104902958612" />
-      <entry key="H2" value="663.0626036373963" />
-      <entry key="H4" value="1487.4724920977267" />
-      <entry key="D1" value="4890.305566189153" />
-      <entry key="W1" value="6488.63176275159" />
+      <entry key="MS100" value="9.25155731596874E-5" />
+      <entry key="MS500" value="0.19328173733763473" />
+      <entry key="S2" value="1.7033000821256556" />
+      <entry key="S5" value="3.477337967278799" />
+      <entry key="S10" value="4.7605713607156295" />
+      <entry key="S30" value="6.56255738019562" />
+      <entry key="S60" value="9.396864894772554" />
+      <entry key="M2" value="15.370721066844052" />
+      <entry key="M5" value="27.646162621517405" />
+      <entry key="M10" value="50.60783586583057" />
+      <entry key="M15" value="75.89252267078498" />
+      <entry key="M30" value="142.0913952038446" />
+      <entry key="H1" value="276.1076741410561" />
+      <entry key="H2" value="636.7302842276912" />
+      <entry key="H4" value="1446.1827388248162" />
+      <entry key="D1" value="4906.270892861004" />
+      <entry key="W1" value="6562.920782051884" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -128,6 +129,7 @@
     &quot;Cargo.Run foo.executor&quot;: &quot;Run&quot;,
     &quot;Cargo.Run grp.executor&quot;: &quot;Debug&quot;,
     &quot;Cargo.Run grp_survey.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Run no_overlap.executor&quot;: &quot;Run&quot;,
     &quot;Cargo.Run valentain.executor&quot;: &quot;Run&quot;,
     &quot;Cargo.Test counter::shelf::tests::len.executor&quot;: &quot;Run&quot;,
     &quot;Cargo.Test counter::shelf::tests::racks.executor&quot;: &quot;Run&quot;,
@@ -174,14 +176,14 @@
     &quot;org.rust.cargo.project.model.impl.CargoExternalSystemProjectAware.subscribe.first.balloon&quot;: &quot;&quot;,
     &quot;org.rust.first.attach.projects&quot;: &quot;true&quot;,
     &quot;rearrange.code.on.save&quot;: &quot;true&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;language.rust.cargo.check&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.github.toxdev.fish.lsp.FishLspConfigurable&quot;,
     &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
   }
 }</component>
   <component name="RsExternalLinterProjectSettings">
     <option name="tool" value="Clippy" />
   </component>
-  <component name="RunManager" selected="Cargo.Run grp_survey">
+  <component name="RunManager" selected="Cargo.Run no_overlap">
     <configuration name="Run annual" type="CargoCommandRunConfiguration" factoryName="Cargo Command">
       <option name="buildProfileId" value="dev" />
       <option name="command" value="run --package driver --bin annual" />
@@ -235,8 +237,8 @@
         <option name="CARGO.BUILD_TASK_PROVIDER" enabled="true" />
       </method>
     </configuration>
-    <configuration name="Test grp::slot::tests::available_count" type="CargoCommandRunConfiguration" factoryName="Cargo Command" temporary="true">
-      <option name="command" value="test --package playground --lib -- grp::slot::tests::available_count --exact" />
+    <configuration name="Run no_overlap" type="CargoCommandRunConfiguration" factoryName="Cargo Command" temporary="true">
+      <option name="command" value="run --package driver --bin no_overlap -- -p 100 -i 10" />
       <option name="workingDirectory" value="file://$PROJECT_DIR$" />
       <envs />
       <option name="emulateTerminal" value="true" />
@@ -252,9 +254,8 @@
         <option name="CARGO.BUILD_TASK_PROVIDER" enabled="true" />
       </method>
     </configuration>
-    <configuration name="Test grp::slot::tests::issue" type="CargoCommandRunConfiguration" factoryName="Cargo Command" temporary="true">
-      <option name="buildProfileId" value="test" />
-      <option name="command" value="test --package playground --lib -- grp::slot::tests::issue --exact" />
+    <configuration name="Test grp::slot::tests::available_count" type="CargoCommandRunConfiguration" factoryName="Cargo Command" temporary="true">
+      <option name="command" value="test --package playground --lib -- grp::slot::tests::available_count --exact" />
       <option name="workingDirectory" value="file://$PROJECT_DIR$" />
       <envs />
       <option name="emulateTerminal" value="true" />
@@ -322,13 +323,23 @@
         <option name="CARGO.BUILD_TASK_PROVIDER" enabled="true" />
       </method>
     </configuration>
+    <list>
+      <item itemvalue="Cargo.Run annual" />
+      <item itemvalue="Cargo.Run main" />
+      <item itemvalue="Cargo.Test japanese-jumbo-lottery-sim" />
+      <item itemvalue="Cargo.Run grp_survey" />
+      <item itemvalue="Cargo.Run no_overlap" />
+      <item itemvalue="Cargo.Test grp::slot::tests::available_count" />
+      <item itemvalue="Cargo.Test grp::slot::tests::issued_count" />
+      <item itemvalue="Cargo.Test slot::tests" />
+    </list>
     <recent_temporary>
       <list>
+        <item itemvalue="Cargo.Run no_overlap" />
         <item itemvalue="Cargo.Run grp_survey" />
         <item itemvalue="Cargo.Test slot::tests" />
         <item itemvalue="Cargo.Test grp::slot::tests::available_count" />
         <item itemvalue="Cargo.Test grp::slot::tests::issued_count" />
-        <item itemvalue="Cargo.Test grp::slot::tests::issue" />
       </list>
     </recent_temporary>
   </component>
@@ -371,7 +382,8 @@
     <MESSAGE value="add grp rack module&#10;&#10;can't compiled" />
     <MESSAGE value="add grp survey driver bin" />
     <MESSAGE value="add grp survey runner script" />
-    <option name="LAST_COMMIT_MESSAGE" value="add grp survey runner script" />
+    <MESSAGE value="add grp survey iteration arg" />
+    <option name="LAST_COMMIT_MESSAGE" value="add grp survey iteration arg" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
