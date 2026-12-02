@@ -35,32 +35,22 @@ impl Default for Datum {
 }
 
 pub struct Player {
-	id: u64,
-	process_id: u32,
-	strategy: Strategy,
+	env_id: u8,
+	batch_id: u8,
+	pub player_id: u32,
+	pub strategy: Strategy,
 	pub datum: Mutex<Datum>,
 }
 
 impl Player {
-	pub fn new(process_id: u32, id: u64, strategy: Strategy) -> Self {
+	pub fn new(env_id: u8, batch_id: u8, player_id: u32, strategy: Strategy) -> Self {
 		Self {
-			id,
-			process_id,
+			env_id,
+			batch_id,
+			player_id,
 			strategy,
 			datum: Mutex::new(Datum::default()),
 		}
-	}
-
-	pub fn id(&self) -> u64 {
-		self.id
-	}
-
-	pub fn process_id(&self) -> u32 {
-		self.process_id
-	}
-
-	pub fn strategy(&self) -> Strategy {
-		self.strategy
 	}
 
 	pub fn try_accumulate(&self, payout: &Payout, cost: Decimal) -> bool {
@@ -95,7 +85,9 @@ impl ToDsv for Player {
 		for p in prizes() {
 			let (pay, cnt) = lock.prizes.get(&p).unwrap();
 
-			writer.write_value_field(&self.id, QuoteMode::AutoDetect)?;
+			writer.write_value_field(&self.env_id, QuoteMode::AutoDetect)?;
+			writer.write_value_field(&self.batch_id, QuoteMode::AutoDetect)?;
+			writer.write_value_field(&self.player_id, QuoteMode::AutoDetect)?;
 			writer.write_str_field(tmp, QuoteMode::AutoDetect)?;
 
 			let p = match &p {
@@ -126,10 +118,12 @@ mod test {
 	use super::*;
 	#[test]
 	fn new() {
-		let mut fixture = Player::new(100, 42, Strategy::Random);
-		assert_eq!(fixture.id, 42);
+		let mut fixture = Player::new(100, 42, 10, Strategy::Random);
+
+		assert_eq!(fixture.env_id, 100);
+		assert_eq!(fixture.batch_id, 42);
+		assert_eq!(fixture.player_id, 10);
 		assert_eq!(fixture.strategy, Strategy::Random);
-		assert_eq!(fixture.process_id, 100);
 
 		let ptr = fixture.datum.get_mut().unwrap();
 		assert_eq!(ptr.payed, Decimal::ZERO);
@@ -142,27 +136,9 @@ mod test {
 	}
 
 	#[test]
-	fn process_id() {
-		let fixture = Player::new(100, 42, Strategy::Random);
-		assert_eq!(100, fixture.process_id);
-	}
-
-	#[test]
-	fn id() {
-		let fixture = Player::new(100, 42, Strategy::Random);
-		assert_eq!(fixture.id(), 42);
-	}
-
-	#[test]
-	fn strategy() {
-		let fixture = Player::new(100, 42, Strategy::Random);
-		assert_eq!(fixture.strategy(), Strategy::Random);
-	}
-
-	#[test]
-	fn try_accumlate() {
+	fn try_accumulate() {
 		use implementation::prelude::payout::Record;
-		let fixture = Player::new(100, 42, Strategy::Random);
+		let fixture = Player::new(100, 42, 114514, Strategy::Random);
 
 		let pay = Payout::new(
 			Ticket::new(2, 10, 114_514),

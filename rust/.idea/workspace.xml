@@ -17,10 +17,13 @@
     </cargoProject>
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="2268c769-96bb-4645-a0b2-2a826b3c14e4" name="Changes" comment="add grp survey iteration arg">
-      <change afterPath="$PROJECT_DIR$/driver/src/bin/no_overlap.rs" afterDir="false" />
+    <list default="true" id="2268c769-96bb-4645-a0b2-2a826b3c14e4" name="Changes" comment="add grp no overlap driver bin">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run_grp.fish" beforeDir="false" afterPath="$PROJECT_DIR$/run_grp.fish" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/driver/Cargo.toml" beforeDir="false" afterPath="$PROJECT_DIR$/driver/Cargo.toml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/driver/src/args.rs" beforeDir="false" afterPath="$PROJECT_DIR$/driver/src/args.rs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/driver/src/bin/1_5million.rs" beforeDir="false" afterPath="$PROJECT_DIR$/driver/src/bin/1_5million.rs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/driver/src/dump.rs" beforeDir="false" afterPath="$PROJECT_DIR$/driver/src/dump.rs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/driver/src/player.rs" beforeDir="false" afterPath="$PROJECT_DIR$/driver/src/player.rs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -55,61 +58,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000925138472558" />
-      <entry key="MS500" value="1.1756367938857495" />
-      <entry key="S2" value="2.3411137231549835" />
-      <entry key="S5" value="3.8203615119231626" />
-      <entry key="S10" value="4.957393642367888" />
-      <entry key="S30" value="6.458874839128903" />
-      <entry key="S60" value="8.49803656040112" />
-      <entry key="M2" value="12.971299786305577" />
-      <entry key="M5" value="22.67343866776692" />
-      <entry key="M10" value="41.46525183606477" />
-      <entry key="M15" value="62.085198611533" />
-      <entry key="M30" value="114.88760316580928" />
-      <entry key="H1" value="218.72455276610432" />
-      <entry key="H2" value="496.1225029005272" />
-      <entry key="H4" value="1112.448077696338" />
-      <entry key="D1" value="3690.6188649536202" />
-      <entry key="W1" value="4912.0969539587795" />
+      <entry key="MS100" value="1.0000005789732382" />
+      <entry key="MS500" value="1.0565629039301816" />
+      <entry key="S2" value="1.4876777307644353" />
+      <entry key="S5" value="1.7503608720892057" />
+      <entry key="S10" value="1.8798234575195616" />
+      <entry key="S30" value="3.356010349516804" />
+      <entry key="S60" value="7.324746431357928" />
+      <entry key="M2" value="13.141709819150819" />
+      <entry key="M5" value="21.764513474342976" />
+      <entry key="M10" value="40.5136950277753" />
+      <entry key="M15" value="65.52859148760692" />
+      <entry key="M30" value="140.07274092623027" />
+      <entry key="H1" value="267.07943709417236" />
+      <entry key="H2" value="542.5663215551607" />
+      <entry key="H4" value="1148.6490115698848" />
+      <entry key="D1" value="3807.762794909487" />
+      <entry key="W1" value="5107.637295681372" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="7.018595488159667E-67" />
-      <entry key="S2" value="2.896226597089911E-17" />
-      <entry key="S5" value="2.575456242296805E-7" />
-      <entry key="S10" value="6.67754819162854E-4" />
-      <entry key="S30" value="0.20002220417252828" />
-      <entry key="S60" value="1.0287464895073275" />
-      <entry key="M2" value="2.5617911774181423" />
-      <entry key="M5" value="5.100773907281702" />
-      <entry key="M10" value="9.233780579701525" />
-      <entry key="M15" value="13.882158820193721" />
-      <entry key="M30" value="27.258397565292505" />
-      <entry key="H1" value="57.42843691812442" />
-      <entry key="H2" value="140.65369746449858" />
-      <entry key="H4" value="333.7839486453664" />
-      <entry key="D1" value="1215.6806292007032" />
-      <entry key="W1" value="1650.8293593323103" />
+      <entry key="MS100" value="3.6409409485624903E-246" />
+      <entry key="MS500" value="8.176254101122442E-50" />
+      <entry key="S2" value="6.221536453198602E-13" />
+      <entry key="S5" value="1.843683457342186E-5" />
+      <entry key="S10" value="0.0064410040949481615" />
+      <entry key="S30" value="0.43197597196006443" />
+      <entry key="S60" value="1.571556169231664" />
+      <entry key="M2" value="3.491013573493959" />
+      <entry key="M5" value="6.727617881800376" />
+      <entry key="M10" value="11.88920225020676" />
+      <entry key="M15" value="17.555106103703768" />
+      <entry key="M30" value="33.79408511212047" />
+      <entry key="H1" value="64.9986442198133" />
+      <entry key="H2" value="142.76227208828507" />
+      <entry key="H4" value="328.6684012986184" />
+      <entry key="D1" value="1230.264762037237" />
+      <entry key="W1" value="1690.69907298692" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="9.25155731596874E-5" />
-      <entry key="MS500" value="0.19328173733763473" />
-      <entry key="S2" value="1.7033000821256556" />
-      <entry key="S5" value="3.477337967278799" />
-      <entry key="S10" value="4.7605713607156295" />
-      <entry key="S30" value="6.56255738019562" />
-      <entry key="S60" value="9.396864894772554" />
-      <entry key="M2" value="15.370721066844052" />
-      <entry key="M5" value="27.646162621517405" />
-      <entry key="M10" value="50.60783586583057" />
-      <entry key="M15" value="75.89252267078498" />
-      <entry key="M30" value="142.0913952038446" />
-      <entry key="H1" value="276.1076741410561" />
-      <entry key="H2" value="636.7302842276912" />
-      <entry key="H4" value="1446.1827388248162" />
-      <entry key="D1" value="4906.270892861004" />
-      <entry key="W1" value="6562.920782051884" />
+      <entry key="MS100" value="0.8350883897007695" />
+      <entry key="MS500" value="1.0188569488092034" />
+      <entry key="S2" value="1.4736630757007718" />
+      <entry key="S5" value="1.74366045458514" />
+      <entry key="S10" value="1.8812952162816694" />
+      <entry key="S30" value="3.753793840299478" />
+      <entry key="S60" value="8.839524824559303" />
+      <entry key="M2" value="16.575677115854916" />
+      <entry key="M5" value="28.452602488119933" />
+      <entry key="M10" value="52.36856186294752" />
+      <entry key="M15" value="83.04776434235875" />
+      <entry key="M30" value="173.8276336882129" />
+      <entry key="H1" value="332.0382454578368" />
+      <entry key="H2" value="685.2859137858114" />
+      <entry key="H4" value="1477.2703271079372" />
+      <entry key="D1" value="5037.998818981033" />
+      <entry key="W1" value="6798.330733148795" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -183,7 +186,25 @@
   <component name="RsExternalLinterProjectSettings">
     <option name="tool" value="Clippy" />
   </component>
-  <component name="RunManager" selected="Cargo.Run no_overlap">
+  <component name="RunManager" selected="Cargo.Run 1_5million">
+    <configuration name="Run 1_5million" type="CargoCommandRunConfiguration" factoryName="Cargo Command" temporary="true">
+      <option name="buildProfileId" value="dev" />
+      <option name="command" value="run --package driver --bin 1_5million" />
+      <option name="workingDirectory" value="file://$PROJECT_DIR$" />
+      <envs />
+      <option name="emulateTerminal" value="true" />
+      <option name="channel" value="DEFAULT" />
+      <option name="requiredFeatures" value="true" />
+      <option name="allFeatures" value="false" />
+      <option name="withSudo" value="false" />
+      <option name="buildTarget" value="REMOTE" />
+      <option name="backtrace" value="SHORT" />
+      <option name="isRedirectInput" value="false" />
+      <option name="redirectInputPath" value="" />
+      <method v="2">
+        <option name="CARGO.BUILD_TASK_PROVIDER" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="Run annual" type="CargoCommandRunConfiguration" factoryName="Cargo Command">
       <option name="buildProfileId" value="dev" />
       <option name="command" value="run --package driver --bin annual" />
@@ -254,43 +275,27 @@
         <option name="CARGO.BUILD_TASK_PROVIDER" enabled="true" />
       </method>
     </configuration>
-    <configuration name="Test grp::slot::tests::available_count" type="CargoCommandRunConfiguration" factoryName="Cargo Command" temporary="true">
-      <option name="command" value="test --package playground --lib -- grp::slot::tests::available_count --exact" />
-      <option name="workingDirectory" value="file://$PROJECT_DIR$" />
-      <envs />
-      <option name="emulateTerminal" value="true" />
-      <option name="channel" value="DEFAULT" />
-      <option name="requiredFeatures" value="true" />
-      <option name="allFeatures" value="false" />
-      <option name="withSudo" value="false" />
-      <option name="buildTarget" value="REMOTE" />
-      <option name="backtrace" value="SHORT" />
-      <option name="isRedirectInput" value="false" />
-      <option name="redirectInputPath" value="" />
-      <method v="2">
-        <option name="CARGO.BUILD_TASK_PROVIDER" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="Test grp::slot::tests::issued_count" type="CargoCommandRunConfiguration" factoryName="Cargo Command" temporary="true">
-      <option name="command" value="test --package playground --lib -- grp::slot::tests::issued_count --exact" />
-      <option name="workingDirectory" value="file://$PROJECT_DIR$" />
-      <envs />
-      <option name="emulateTerminal" value="true" />
-      <option name="channel" value="DEFAULT" />
-      <option name="requiredFeatures" value="true" />
-      <option name="allFeatures" value="false" />
-      <option name="withSudo" value="false" />
-      <option name="buildTarget" value="REMOTE" />
-      <option name="backtrace" value="SHORT" />
-      <option name="isRedirectInput" value="false" />
-      <option name="redirectInputPath" value="" />
-      <method v="2">
-        <option name="CARGO.BUILD_TASK_PROVIDER" enabled="true" />
-      </method>
-    </configuration>
     <configuration name="Test japanese-jumbo-lottery-sim" type="CargoCommandRunConfiguration" factoryName="Cargo Command">
       <option name="buildProfileId" value="test" />
       <option name="command" value="test --workspace" />
+      <option name="workingDirectory" value="file://$PROJECT_DIR$" />
+      <envs />
+      <option name="emulateTerminal" value="true" />
+      <option name="channel" value="DEFAULT" />
+      <option name="requiredFeatures" value="true" />
+      <option name="allFeatures" value="false" />
+      <option name="withSudo" value="false" />
+      <option name="buildTarget" value="REMOTE" />
+      <option name="backtrace" value="SHORT" />
+      <option name="isRedirectInput" value="false" />
+      <option name="redirectInputPath" value="" />
+      <method v="2">
+        <option name="CARGO.BUILD_TASK_PROVIDER" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Test player::test" type="CargoCommandRunConfiguration" factoryName="Cargo Command" temporary="true">
+      <option name="buildProfileId" value="test" />
+      <option name="command" value="test --package driver --lib -- player::test" />
       <option name="workingDirectory" value="file://$PROJECT_DIR$" />
       <envs />
       <option name="emulateTerminal" value="true" />
@@ -327,19 +332,19 @@
       <item itemvalue="Cargo.Run annual" />
       <item itemvalue="Cargo.Run main" />
       <item itemvalue="Cargo.Test japanese-jumbo-lottery-sim" />
+      <item itemvalue="Cargo.Run 1_5million" />
+      <item itemvalue="Cargo.Test player::test" />
       <item itemvalue="Cargo.Run grp_survey" />
       <item itemvalue="Cargo.Run no_overlap" />
-      <item itemvalue="Cargo.Test grp::slot::tests::available_count" />
-      <item itemvalue="Cargo.Test grp::slot::tests::issued_count" />
       <item itemvalue="Cargo.Test slot::tests" />
     </list>
     <recent_temporary>
       <list>
+        <item itemvalue="Cargo.Run 1_5million" />
+        <item itemvalue="Cargo.Test player::test" />
         <item itemvalue="Cargo.Run no_overlap" />
         <item itemvalue="Cargo.Run grp_survey" />
         <item itemvalue="Cargo.Test slot::tests" />
-        <item itemvalue="Cargo.Test grp::slot::tests::available_count" />
-        <item itemvalue="Cargo.Test grp::slot::tests::issued_count" />
       </list>
     </recent_temporary>
   </component>
@@ -383,7 +388,8 @@
     <MESSAGE value="add grp survey driver bin" />
     <MESSAGE value="add grp survey runner script" />
     <MESSAGE value="add grp survey iteration arg" />
-    <option name="LAST_COMMIT_MESSAGE" value="add grp survey iteration arg" />
+    <MESSAGE value="add grp no overlap driver bin" />
+    <option name="LAST_COMMIT_MESSAGE" value="add grp no overlap driver bin" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

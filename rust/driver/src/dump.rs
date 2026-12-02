@@ -10,7 +10,15 @@ pub fn dump_players(path: &Path, scr: &[Player]) -> std::io::Result<()> {
 	let file = File::create(path)?;
 	let mut writer = dsv_writer::RawWriter::try_new(file, '\t', dsv_writer::NewLine::Lf).unwrap();
 
-	writer.write_str_field("id", QuoteMode::AutoDetect).unwrap();
+	writer
+		.write_str_field("env_id", QuoteMode::AutoDetect)
+		.unwrap();
+	writer
+		.write_str_field("batch_id", QuoteMode::AutoDetect)
+		.unwrap();
+	writer
+		.write_str_field("player_id", QuoteMode::AutoDetect)
+		.unwrap();
 	writer
 		.write_str_field("strategy", QuoteMode::AutoDetect)
 		.unwrap();
@@ -34,9 +42,20 @@ pub fn dump_players(path: &Path, scr: &[Player]) -> std::io::Result<()> {
 	Ok(())
 }
 
-pub fn dump_outcome(path: &Path, scr: &[(u8, String, [AggDatum; 9])]) -> std::io::Result<()> {
+//env,batch,ye
+pub fn dump_outcome(
+	path: &Path,
+	scr: &[(u8, u8, u8, String, [AggDatum; 9])],
+) -> std::io::Result<()> {
 	let file = File::create(path)?;
 	let mut writer = dsv_writer::RawWriter::try_new(file, '\t', NewLine::Lf).unwrap();
+
+	writer
+		.write_str_field("env_id", QuoteMode::AutoDetect)
+		.unwrap();
+	writer
+		.write_str_field("process_id", QuoteMode::AutoDetect)
+		.unwrap();
 
 	writer
 		.write_str_field("year", QuoteMode::AutoDetect)
@@ -56,8 +75,14 @@ pub fn dump_outcome(path: &Path, scr: &[(u8, String, [AggDatum; 9])]) -> std::io
 
 	writer.end_of_record(false).unwrap();
 
-	for (yr, nme, arr) in scr.iter() {
+	for (env, batch, yr, nme, arr) in scr.iter() {
 		for (kind, cnt, reward) in arr.iter() {
+			writer
+				.write_value_field(env, QuoteMode::AutoDetect)
+				.unwrap();
+			writer
+				.write_value_field(batch, QuoteMode::AutoDetect)
+				.unwrap();
 			writer.write_value_field(yr, QuoteMode::AutoDetect).unwrap();
 			writer.write_str_field(nme, QuoteMode::AutoDetect).unwrap();
 

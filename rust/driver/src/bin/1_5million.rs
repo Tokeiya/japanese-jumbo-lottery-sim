@@ -24,14 +24,14 @@ fn main() {
 	let agg = Mutex::new(Vec::new());
 
 	for i in 0..750_000 {
-		players.push(Player::new(arg.process_id, i, Strategy::Sequence));
+		players.push(Player::new(arg.env_id, arg.batch_id, i, Strategy::Sequence));
 	}
 
 	for i in 750_000..1_500_000 {
-		players.push(Player::new(arg.process_id, i, Strategy::Random));
+		players.push(Player::new(arg.env_id, arg.batch_id, i, Strategy::Random));
 	}
 
-	let range = if cfg!(debug_assertions) { 0..5 } else { 0..60 };
+	let range = 0..arg.year;
 
 	if cfg!(debug_assertions) {
 		for year in range {
@@ -39,7 +39,7 @@ fn main() {
 				let r = proc(year, &spec, &mut rand::rng(), &players);
 
 				let mut lock = agg.lock().unwrap();
-				lock.push((year, spec.name().to_string(), r));
+				lock.push((arg.env_id, arg.batch_id, year, spec.name().to_string(), r));
 			}
 		}
 	} else {
@@ -48,7 +48,7 @@ fn main() {
 				let r = proc(year, &spec, &mut rand::rng(), &players);
 
 				let mut lock = agg.lock().unwrap();
-				lock.push((year, spec.name().to_string(), r));
+				lock.push((arg.env_id, arg.batch_id, year, spec.name().to_string(), r));
 			}
 		});
 	}
@@ -96,7 +96,7 @@ fn lottery_proc(
 		.iter()
 		.map(|p| {
 			(
-				match p.strategy() {
+				match p.strategy {
 					Strategy::Random => rand_store.take_10().unwrap(),
 					Strategy::Sequence => take_sequence(&mut shelf, rng),
 				},
@@ -110,7 +110,7 @@ fn lottery_proc(
 		let mut min_grp = 10;
 		let mut min_num = 10;
 		for (t, p) in p.iter() {
-			match p.strategy() {
+			match p.strategy {
 				Strategy::Random => {
 					let mut grp = HashSet::new();
 					let mut num = HashSet::new();
@@ -124,7 +124,7 @@ fn lottery_proc(
 					min_grp = usize::min(min_grp, grp.len());
 					min_num = usize::min(min_num, num.len());
 
-					assert!(grp.len() >= 5, "id:{}:{}", p.id(), grp.len());
+					assert!(grp.len() >= 5, "id:{}:{}", p.player_id, grp.len());
 					assert!(num.len() >= 5, "{}", num.len());
 				}
 				Strategy::Sequence => {
@@ -138,7 +138,6 @@ fn lottery_proc(
 						recent += 1;
 					}
 				}
-				_ => unreachable!(),
 			}
 		}
 
