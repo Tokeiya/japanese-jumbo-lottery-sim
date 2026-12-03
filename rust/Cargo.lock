@@ -497,6 +497,7 @@ name = "playground"
 version = "0.1.0"
 dependencies = [
  "driver",
+ "dsv_writer",
  "implementation",
  "overwrite-ring-buffer",
  "rand 0.10.4",
