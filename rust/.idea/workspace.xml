@@ -17,17 +17,16 @@
     </cargoProject>
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="2268c769-96bb-4645-a0b2-2a826b3c14e4" name="Changes" comment="add grp survey iteration arg">
-      <change beforePath="$PROJECT_DIR$/../py_office/.idea/dataSources.local.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../py_office/.idea/dataSources.local.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../py_office/.idea/dataSources.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../py_office/.idea/dataSources.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../py_office/.idea/dataSources/44a715f6-42a4-480b-bec8-5e3fc340379a.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../py_office/.idea/dataSources/44a715f6-42a4-480b-bec8-5e3fc340379a/storage_v2/_src_/schema/main.uQUzAA.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../py_office/.idea/dataSources/data_sources_history.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../py_office/.idea/dataSources/data_sources_history.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../py_office/.idea/data_source_mapping.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../py_office/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../py_office/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../py_office/note.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/../py_office/note.ipynb" afterDir="false" />
+    <list default="true" id="2268c769-96bb-4645-a0b2-2a826b3c14e4" name="Changes" comment="add env batch year args to driver">
+      <change afterPath="$PROJECT_DIR$/driver/src/async_writer.rs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/playground/src/bin/rnd_walk.rs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../distribute.fish" beforeDir="false" afterPath="$PROJECT_DIR$/../distribute.fish" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../py_home/initialize.py" beforeDir="false" afterPath="$PROJECT_DIR$/../py_home/initialize.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Cargo.lock" beforeDir="false" afterPath="$PROJECT_DIR$/Cargo.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/driver/src/lib.rs" beforeDir="false" afterPath="$PROJECT_DIR$/driver/src/lib.rs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/playground/Cargo.toml" beforeDir="false" afterPath="$PROJECT_DIR$/playground/Cargo.toml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run.fish" beforeDir="false" afterPath="$PROJECT_DIR$/run.fish" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -62,61 +61,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000925138472558" />
-      <entry key="MS500" value="1.1756367938857495" />
-      <entry key="S2" value="2.3411137231549835" />
-      <entry key="S5" value="3.8203615119231626" />
-      <entry key="S10" value="4.957393642367888" />
-      <entry key="S30" value="6.458874839128903" />
-      <entry key="S60" value="8.49803656040112" />
-      <entry key="M2" value="12.971299786305577" />
-      <entry key="M5" value="22.67343866776692" />
-      <entry key="M10" value="41.46525183606477" />
-      <entry key="M15" value="62.085198611533" />
-      <entry key="M30" value="114.88760316580928" />
-      <entry key="H1" value="218.72455276610432" />
-      <entry key="H2" value="496.1225029005272" />
-      <entry key="H4" value="1112.448077696338" />
-      <entry key="D1" value="3690.6188649536202" />
-      <entry key="W1" value="4912.0969539587795" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.000162193092541" />
+      <entry key="S2" value="1.1128520637630122" />
+      <entry key="S5" value="1.4221335916173294" />
+      <entry key="S10" value="1.766379641718852" />
+      <entry key="S30" value="3.647936353440532" />
+      <entry key="S60" value="6.005128008816121" />
+      <entry key="M2" value="8.636585824194784" />
+      <entry key="M5" value="16.120908162448668" />
+      <entry key="M10" value="33.14163480743426" />
+      <entry key="M15" value="54.62820256930939" />
+      <entry key="M30" value="132.05106243438252" />
+      <entry key="H1" value="295.4175387881022" />
+      <entry key="H2" value="604.3367140279221" />
+      <entry key="H4" value="1220.7040456065363" />
+      <entry key="D1" value="4091.8763003324593" />
+      <entry key="W1" value="5588.678354869371" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="7.018595488159667E-67" />
-      <entry key="S2" value="2.896226597089911E-17" />
-      <entry key="S5" value="2.575456242296805E-7" />
-      <entry key="S10" value="6.67754819162854E-4" />
-      <entry key="S30" value="0.20002220417252828" />
-      <entry key="S60" value="1.0287464895073275" />
-      <entry key="M2" value="2.5617911774181423" />
-      <entry key="M5" value="5.100773907281702" />
-      <entry key="M10" value="9.233780579701525" />
-      <entry key="M15" value="13.882158820193721" />
-      <entry key="M30" value="27.258397565292505" />
-      <entry key="H1" value="57.42843691812442" />
-      <entry key="H2" value="140.65369746449858" />
-      <entry key="H4" value="333.7839486453664" />
-      <entry key="D1" value="1215.6806292007032" />
-      <entry key="W1" value="1650.8293593323103" />
+      <entry key="MS100" value="1.2676786086662365E-53" />
+      <entry key="MS500" value="2.6339154657992828E-11" />
+      <entry key="S2" value="0.002266495422730053" />
+      <entry key="S5" value="0.09443392418721852" />
+      <entry key="S10" value="0.4389696241508465" />
+      <entry key="S30" value="1.9609754284536556" />
+      <entry key="S60" value="3.273606668139774" />
+      <entry key="M2" value="4.4542733611383944" />
+      <entry key="M5" value="6.685567599396689" />
+      <entry key="M10" value="11.25325471241936" />
+      <entry key="M15" value="16.993956483038218" />
+      <entry key="M30" value="37.59653793313631" />
+      <entry key="H1" value="79.97854477036783" />
+      <entry key="H2" value="162.5931985780865" />
+      <entry key="H4" value="343.01126885455704" />
+      <entry key="D1" value="1294.7321391113637" />
+      <entry key="W1" value="1817.3625537150047" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="9.25155731596874E-5" />
-      <entry key="MS500" value="0.19328173733763473" />
-      <entry key="S2" value="1.7033000821256556" />
-      <entry key="S5" value="3.477337967278799" />
-      <entry key="S10" value="4.7605713607156295" />
-      <entry key="S30" value="6.56255738019562" />
-      <entry key="S60" value="9.396864894772554" />
-      <entry key="M2" value="15.370721066844052" />
-      <entry key="M5" value="27.646162621517405" />
-      <entry key="M10" value="50.60783586583057" />
-      <entry key="M15" value="75.89252267078498" />
-      <entry key="M30" value="142.0913952038446" />
-      <entry key="H1" value="276.1076741410561" />
-      <entry key="H2" value="636.7302842276912" />
-      <entry key="H4" value="1446.1827388248162" />
-      <entry key="D1" value="4906.270892861004" />
-      <entry key="W1" value="6562.920782051884" />
+      <entry key="MS100" value="0.8950250709279725" />
+      <entry key="MS500" value="0.9781256185400984" />
+      <entry key="S2" value="1.0833053078141892" />
+      <entry key="S5" value="1.4059265235506107" />
+      <entry key="S10" value="1.999162259453503" />
+      <entry key="S30" value="5.382746374595491" />
+      <entry key="S60" value="9.1083205011322" />
+      <entry key="M2" value="12.980921779708735" />
+      <entry key="M5" value="22.743105539944263" />
+      <entry key="M10" value="44.345898710444516" />
+      <entry key="M15" value="71.5772713613671" />
+      <entry key="M30" value="169.6050823067433" />
+      <entry key="H1" value="375.3531937424499" />
+      <entry key="H2" value="766.8858667706113" />
+      <entry key="H4" value="1563.6684582019257" />
+      <entry key="D1" value="5386.578607831731" />
+      <entry key="W1" value="7406.034911740627" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -128,69 +127,88 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Cargo.Run 1_5million.executor&quot;: &quot;Run&quot;,
-    &quot;Cargo.Run annual.executor&quot;: &quot;Run&quot;,
-    &quot;Cargo.Run draw_test.executor&quot;: &quot;Run&quot;,
-    &quot;Cargo.Run foo.executor&quot;: &quot;Run&quot;,
-    &quot;Cargo.Run grp.executor&quot;: &quot;Debug&quot;,
-    &quot;Cargo.Run grp_survey.executor&quot;: &quot;Run&quot;,
-    &quot;Cargo.Run no_overlap.executor&quot;: &quot;Run&quot;,
-    &quot;Cargo.Run valentain.executor&quot;: &quot;Run&quot;,
-    &quot;Cargo.Test counter::shelf::tests::len.executor&quot;: &quot;Run&quot;,
-    &quot;Cargo.Test counter::shelf::tests::racks.executor&quot;: &quot;Run&quot;,
-    &quot;Cargo.Test counter::shelf::tests::racks_mut.executor&quot;: &quot;Run&quot;,
-    &quot;Cargo.Test counter::shelf::tests::trim.executor&quot;: &quot;Run&quot;,
-    &quot;Cargo.Test decimal_formatter::test.executor&quot;: &quot;Run&quot;,
-    &quot;Cargo.Test drawing_machine::tests.executor&quot;: &quot;Run&quot;,
-    &quot;Cargo.Test grp::slot::tests::available_count.executor&quot;: &quot;Run&quot;,
-    &quot;Cargo.Test grp::slot::tests::issue.executor&quot;: &quot;Run&quot;,
-    &quot;Cargo.Test grp::slot::tests::issued_count.executor&quot;: &quot;Run&quot;,
-    &quot;Cargo.Test grp::slot::tests::new.executor&quot;: &quot;Run&quot;,
-    &quot;Cargo.Test player::test.executor&quot;: &quot;Run&quot;,
-    &quot;Cargo.Test random_store::tests.executor&quot;: &quot;Run&quot;,
-    &quot;Cargo.Test random_store::tests::foo.executor&quot;: &quot;Run&quot;,
-    &quot;Cargo.Test random_store::tests::len_is_empty.executor&quot;: &quot;Run&quot;,
-    &quot;Cargo.Test random_store::tests::new.executor&quot;: &quot;Run&quot;,
-    &quot;Cargo.Test random_store::tests::take_10_digit_seq.executor&quot;: &quot;Run&quot;,
-    &quot;Cargo.Test random_store::tests::take_sequence_test.executor&quot;: &quot;Run&quot;,
-    &quot;Cargo.Test slot::tests.executor&quot;: &quot;Run&quot;,
-    &quot;Cargo.Test ticket::tests.executor&quot;: &quot;Run&quot;,
-    &quot;Cargo.Test ticket::ticket::tests::foo.executor&quot;: &quot;Run&quot;,
-    &quot;Cargo.Test u32_formatter::test.executor&quot;: &quot;Run&quot;,
-    &quot;CidrDebugProfileConversion&quot;: &quot;true&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.rust.reset.selective.auto.import&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;code.cleanup.on.save&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;initial__devel&quot;,
-    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/mnt/wsl/repo/japanese-jumbo-lottery-sim/rust&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;org.rust.cargo.project.model.PROJECT_DISCOVERY&quot;: &quot;true&quot;,
-    &quot;org.rust.cargo.project.model.impl.CargoExternalSystemProjectAware.subscribe.first.balloon&quot;: &quot;&quot;,
-    &quot;org.rust.first.attach.projects&quot;: &quot;true&quot;,
-    &quot;rearrange.code.on.save&quot;: &quot;true&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;com.github.toxdev.fish.lsp.FishLspConfigurable&quot;,
-    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Cargo.Run 1_5million.executor": "Run",
+    "Cargo.Run annual.executor": "Run",
+    "Cargo.Run draw_test.executor": "Run",
+    "Cargo.Run foo.executor": "Run",
+    "Cargo.Run grp.executor": "Debug",
+    "Cargo.Run grp_survey.executor": "Run",
+    "Cargo.Run no_overlap.executor": "Run",
+    "Cargo.Run rnd_walk.executor": "Run",
+    "Cargo.Run valentain.executor": "Run",
+    "Cargo.Test counter::shelf::tests::len.executor": "Run",
+    "Cargo.Test counter::shelf::tests::racks.executor": "Run",
+    "Cargo.Test counter::shelf::tests::racks_mut.executor": "Run",
+    "Cargo.Test counter::shelf::tests::trim.executor": "Run",
+    "Cargo.Test decimal_formatter::test.executor": "Run",
+    "Cargo.Test drawing_machine::tests.executor": "Run",
+    "Cargo.Test grp::slot::tests::available_count.executor": "Run",
+    "Cargo.Test grp::slot::tests::issue.executor": "Run",
+    "Cargo.Test grp::slot::tests::issued_count.executor": "Run",
+    "Cargo.Test grp::slot::tests::new.executor": "Run",
+    "Cargo.Test player::test.executor": "Run",
+    "Cargo.Test random_store::tests.executor": "Run",
+    "Cargo.Test random_store::tests::foo.executor": "Run",
+    "Cargo.Test random_store::tests::len_is_empty.executor": "Run",
+    "Cargo.Test random_store::tests::new.executor": "Run",
+    "Cargo.Test random_store::tests::take_10_digit_seq.executor": "Run",
+    "Cargo.Test random_store::tests::take_sequence_test.executor": "Run",
+    "Cargo.Test slot::tests.executor": "Run",
+    "Cargo.Test ticket::tests.executor": "Run",
+    "Cargo.Test ticket::ticket::tests::foo.executor": "Run",
+    "Cargo.Test u32_formatter::test.executor": "Run",
+    "CidrDebugProfileConversion": "true",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.rust.reset.selective.auto.import": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "code.cleanup.on.save": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "initial__devel",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "/mnt/wsl/repo/dsv_writer",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "org.rust.cargo.project.model.PROJECT_DISCOVERY": "true",
+    "org.rust.cargo.project.model.impl.CargoExternalSystemProjectAware.subscribe.first.balloon": "",
+    "org.rust.first.attach.projects": "true",
+    "rearrange.code.on.save": "true",
+    "settings.editor.selected.configurable": "com.github.toxdev.fish.lsp.FishLspConfigurable",
+    "to.speed.mode.migration.done": "true"
   }
-}</component>
+}]]></component>
   <component name="RsExternalLinterProjectSettings">
     <option name="tool" value="Clippy" />
   </component>
-  <component name="RunManager" selected="Cargo.Run no_overlap">
+  <component name="RunManager" selected="Cargo.Run rnd_walk">
+    <configuration name="Run 1_5million" type="CargoCommandRunConfiguration" factoryName="Cargo Command" temporary="true">
+      <option name="buildProfileId" value="dev" />
+      <option name="command" value="run --package driver --bin 1_5million" />
+      <option name="workingDirectory" value="file://$PROJECT_DIR$" />
+      <envs />
+      <option name="emulateTerminal" value="true" />
+      <option name="channel" value="DEFAULT" />
+      <option name="requiredFeatures" value="true" />
+      <option name="allFeatures" value="false" />
+      <option name="withSudo" value="false" />
+      <option name="buildTarget" value="REMOTE" />
+      <option name="backtrace" value="SHORT" />
+      <option name="isRedirectInput" value="false" />
+      <option name="redirectInputPath" value="" />
+      <method v="2">
+        <option name="CARGO.BUILD_TASK_PROVIDER" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="Run annual" type="CargoCommandRunConfiguration" factoryName="Cargo Command">
       <option name="buildProfileId" value="dev" />
       <option name="command" value="run --package driver --bin annual" />
@@ -261,25 +279,8 @@
         <option name="CARGO.BUILD_TASK_PROVIDER" enabled="true" />
       </method>
     </configuration>
-    <configuration name="Test grp::slot::tests::available_count" type="CargoCommandRunConfiguration" factoryName="Cargo Command" temporary="true">
-      <option name="command" value="test --package playground --lib -- grp::slot::tests::available_count --exact" />
-      <option name="workingDirectory" value="file://$PROJECT_DIR$" />
-      <envs />
-      <option name="emulateTerminal" value="true" />
-      <option name="channel" value="DEFAULT" />
-      <option name="requiredFeatures" value="true" />
-      <option name="allFeatures" value="false" />
-      <option name="withSudo" value="false" />
-      <option name="buildTarget" value="REMOTE" />
-      <option name="backtrace" value="SHORT" />
-      <option name="isRedirectInput" value="false" />
-      <option name="redirectInputPath" value="" />
-      <method v="2">
-        <option name="CARGO.BUILD_TASK_PROVIDER" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="Test grp::slot::tests::issued_count" type="CargoCommandRunConfiguration" factoryName="Cargo Command" temporary="true">
-      <option name="command" value="test --package playground --lib -- grp::slot::tests::issued_count --exact" />
+    <configuration name="Run rnd_walk" type="CargoCommandRunConfiguration" factoryName="Cargo Command" temporary="true">
+      <option name="command" value="run --package playground --bin rnd_walk" />
       <option name="workingDirectory" value="file://$PROJECT_DIR$" />
       <envs />
       <option name="emulateTerminal" value="true" />
@@ -313,8 +314,9 @@
         <option name="CARGO.BUILD_TASK_PROVIDER" enabled="true" />
       </method>
     </configuration>
-    <configuration name="Test slot::tests" type="CargoCommandRunConfiguration" factoryName="Cargo Command" temporary="true">
-      <option name="command" value="test --package playground --lib -- grp::slot::tests" />
+    <configuration name="Test player::test" type="CargoCommandRunConfiguration" factoryName="Cargo Command" temporary="true">
+      <option name="buildProfileId" value="test" />
+      <option name="command" value="test --package driver --lib -- player::test" />
       <option name="workingDirectory" value="file://$PROJECT_DIR$" />
       <envs />
       <option name="emulateTerminal" value="true" />
@@ -334,19 +336,20 @@
       <item itemvalue="Cargo.Run annual" />
       <item itemvalue="Cargo.Run grp_survey" />
       <item itemvalue="Cargo.Run main" />
-      <item itemvalue="Cargo.Run no_overlap" />
-      <item itemvalue="Cargo.Test grp::slot::tests::available_count" />
-      <item itemvalue="Cargo.Test grp::slot::tests::issued_count" />
       <item itemvalue="Cargo.Test japanese-jumbo-lottery-sim" />
-      <item itemvalue="Cargo.Test slot::tests" />
+      <item itemvalue="Cargo.Run rnd_walk" />
+      <item itemvalue="Cargo.Run 1_5million" />
+      <item itemvalue="Cargo.Test player::test" />
+      <item itemvalue="Cargo.Run grp_survey" />
+      <item itemvalue="Cargo.Run no_overlap" />
     </list>
     <recent_temporary>
       <list>
+        <item itemvalue="Cargo.Run rnd_walk" />
+        <item itemvalue="Cargo.Run 1_5million" />
+        <item itemvalue="Cargo.Test player::test" />
         <item itemvalue="Cargo.Run no_overlap" />
         <item itemvalue="Cargo.Run grp_survey" />
-        <item itemvalue="Cargo.Test slot::tests" />
-        <item itemvalue="Cargo.Test grp::slot::tests::available_count" />
-        <item itemvalue="Cargo.Test grp::slot::tests::issued_count" />
       </list>
     </recent_temporary>
   </component>
@@ -390,7 +393,9 @@
     <MESSAGE value="add grp survey driver bin" />
     <MESSAGE value="add grp survey runner script" />
     <MESSAGE value="add grp survey iteration arg" />
-    <option name="LAST_COMMIT_MESSAGE" value="add grp survey iteration arg" />
+    <MESSAGE value="add grp no overlap driver bin" />
+    <MESSAGE value="add env batch year args to driver" />
+    <option name="LAST_COMMIT_MESSAGE" value="add env batch year args to driver" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

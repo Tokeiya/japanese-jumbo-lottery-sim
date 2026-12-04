@@ -211,7 +211,7 @@ checksum = "1435fa1053d8b2fbbe9be7e97eca7f33d37b28409959813daefc1446a14247f1"
 
 [[package]]
 name = "driver"
-version = "0.2.1"
+version = "0.3.0"
 dependencies = [
  "clap",
  "dsv_writer",
@@ -497,6 +497,7 @@ name = "playground"
 version = "0.1.0"
 dependencies = [
  "driver",
+ "dsv_writer",
  "implementation",
  "overwrite-ring-buffer",
  "rand 0.10.4",
