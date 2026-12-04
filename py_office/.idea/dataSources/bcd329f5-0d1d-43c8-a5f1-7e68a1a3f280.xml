@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<dataSource name="SQLite">
+<dataSource name="15million.sqlite">
   <database-model serializer="dbm" dbms="SQLITE" family-id="SQLITE" format-version="4.55">
     <root id="1">
       <ServerVersion>3.51.1</ServerVersion>
@@ -568,7 +568,7 @@
     </routine>
     <schema id="214" parent="1" name="main">
       <Current>1</Current>
-      <LastIntrospectionLocalTimestamp>2026-11-23.08:57:34</LastIntrospectionLocalTimestamp>
+      <LastIntrospectionLocalTimestamp>2026-12-02.08:52:18</LastIntrospectionLocalTimestamp>
     </schema>
     <argument id="215" parent="14">
       <ArgumentDirection>R</ArgumentDirection>
@@ -1806,132 +1806,176 @@
     <argument id="626" parent="213">
       <Position>1</Position>
     </argument>
-    <table id="627" parent="214" name="players"/>
-    <table id="628" parent="214" name="prize_kinds"/>
-    <table id="629" parent="214" name="prizes"/>
+    <table id="627" parent="214" name="player"/>
+    <table id="628" parent="214" name="prize_kind"/>
+    <table id="629" parent="214" name="prize_result"/>
     <table id="630" parent="214" name="sqlite_master">
       <System>1</System>
     </table>
-    <table id="631" parent="214" name="strategy_kinds"/>
-    <column id="632" parent="627" name="id">
+    <table id="631" parent="214" name="strategy_kind"/>
+    <view id="632" parent="214" name="flatten">
+      <SourceTextLength>394</SourceTextLength>
+    </view>
+    <column id="633" parent="627" name="id">
       <Position>1</Position>
       <StoredType>INTEGER|0s</StoredType>
     </column>
-    <column id="633" parent="627" name="strategy">
+    <column id="634" parent="627" name="strategy">
       <NotNull>1</NotNull>
       <Position>2</Position>
       <StoredType>INTEGER|0s</StoredType>
     </column>
-    <foreign-key id="634" parent="627">
+    <foreign-key id="635" parent="627">
       <ColNames>strategy</ColNames>
       <RefColNames>id</RefColNames>
-      <RefTableName>strategy_kinds</RefTableName>
+      <RefTableName>strategy_kind</RefTableName>
     </foreign-key>
-    <key id="635" parent="627">
+    <index id="636" parent="627" name="idx_player_strategy">
+      <ColNames>strategy</ColNames>
+    </index>
+    <key id="637" parent="627">
       <ColNames>id</ColNames>
       <Primary>1</Primary>
     </key>
-    <column id="636" parent="628" name="id">
+    <column id="638" parent="628" name="id">
+      <NotNull>1</NotNull>
       <Position>1</Position>
       <StoredType>INTEGER|0s</StoredType>
     </column>
-    <column id="637" parent="628" name="name">
+    <column id="639" parent="628" name="kind">
       <NotNull>1</NotNull>
       <Position>2</Position>
       <StoredType>TEXT|0s</StoredType>
     </column>
-    <index id="638" parent="628" name="prize_kinds_name">
-      <ColNames>name</ColNames>
+    <index id="640" parent="628" name="sqlite_autoindex_prize_kind_1">
+      <ColNames>kind</ColNames>
+      <NameSurrogate>1</NameSurrogate>
+      <Unique>1</Unique>
     </index>
-    <key id="639" parent="628">
+    <key id="641" parent="628">
       <ColNames>id</ColNames>
       <Primary>1</Primary>
     </key>
-    <column id="640" parent="629" name="id">
+    <key id="642" parent="628">
+      <ColNames>kind</ColNames>
+      <UnderlyingIndexName>sqlite_autoindex_prize_kind_1</UnderlyingIndexName>
+    </key>
+    <column id="643" parent="629" name="id">
       <Position>1</Position>
       <StoredType>INTEGER|0s</StoredType>
     </column>
-    <column id="641" parent="629" name="player_id">
+    <column id="644" parent="629" name="player_id">
       <NotNull>1</NotNull>
       <Position>2</Position>
       <StoredType>INTEGER|0s</StoredType>
     </column>
-    <column id="642" parent="629" name="prize">
+    <column id="645" parent="629" name="prize_id">
       <NotNull>1</NotNull>
       <Position>3</Position>
       <StoredType>INTEGER|0s</StoredType>
     </column>
-    <column id="643" parent="629" name="cnt">
+    <column id="646" parent="629" name="cnt">
       <NotNull>1</NotNull>
       <Position>4</Position>
       <StoredType>INTEGER|0s</StoredType>
     </column>
-    <column id="644" parent="629" name="reward">
+    <column id="647" parent="629" name="payout">
       <NotNull>1</NotNull>
       <Position>5</Position>
       <StoredType>INTEGER|0s</StoredType>
     </column>
-    <foreign-key id="645" parent="629">
+    <foreign-key id="648" parent="629">
       <ColNames>player_id</ColNames>
       <RefColNames>id</RefColNames>
-      <RefTableName>players</RefTableName>
+      <RefTableName>player</RefTableName>
     </foreign-key>
-    <foreign-key id="646" parent="629">
-      <ColNames>prize</ColNames>
+    <foreign-key id="649" parent="629">
+      <ColNames>prize_id</ColNames>
       <RefColNames>id</RefColNames>
-      <RefTableName>prize_kinds</RefTableName>
+      <RefTableName>prize_kind</RefTableName>
     </foreign-key>
-    <index id="647" parent="629" name="idx_prizes_player_id">
+    <index id="650" parent="629" name="idx_prize_result_player_id">
       <ColNames>player_id</ColNames>
     </index>
-    <index id="648" parent="629" name="idx_prizes_prize">
-      <ColNames>prize</ColNames>
+    <index id="651" parent="629" name="idx_prize_result_prize_id">
+      <ColNames>prize_id</ColNames>
     </index>
-    <index id="649" parent="629" name="idx_prizes_cnt">
+    <index id="652" parent="629" name="idx_prize_result_cnt">
       <ColNames>cnt</ColNames>
     </index>
-    <index id="650" parent="629" name="idx_prizes_reward">
-      <ColNames>reward</ColNames>
+    <index id="653" parent="629" name="idx_prize_result_player_payout">
+      <ColNames>payout</ColNames>
     </index>
-    <key id="651" parent="629">
+    <key id="654" parent="629">
       <ColNames>id</ColNames>
       <Primary>1</Primary>
     </key>
-    <column id="652" parent="630" name="type">
+    <column id="655" parent="630" name="type">
       <Position>1</Position>
       <StoredType>TEXT|0s</StoredType>
     </column>
-    <column id="653" parent="630" name="name">
+    <column id="656" parent="630" name="name">
       <Position>2</Position>
       <StoredType>TEXT|0s</StoredType>
     </column>
-    <column id="654" parent="630" name="tbl_name">
+    <column id="657" parent="630" name="tbl_name">
       <Position>3</Position>
       <StoredType>TEXT|0s</StoredType>
     </column>
-    <column id="655" parent="630" name="rootpage">
+    <column id="658" parent="630" name="rootpage">
       <Position>4</Position>
       <StoredType>INT|0s</StoredType>
     </column>
-    <column id="656" parent="630" name="sql">
+    <column id="659" parent="630" name="sql">
       <Position>5</Position>
       <StoredType>TEXT|0s</StoredType>
     </column>
-    <column id="657" parent="631" name="id">
+    <column id="660" parent="631" name="id">
+      <NotNull>1</NotNull>
       <Position>1</Position>
       <StoredType>INTEGER|0s</StoredType>
     </column>
-    <column id="658" parent="631" name="name">
+    <column id="661" parent="631" name="kind">
       <NotNull>1</NotNull>
       <Position>2</Position>
       <StoredType>TEXT|0s</StoredType>
     </column>
-    <index id="659" parent="631" name="strategy_kinds_name">
-      <ColNames>name</ColNames>
+    <index id="662" parent="631" name="sqlite_autoindex_strategy_kind_1">
+      <ColNames>kind</ColNames>
+      <NameSurrogate>1</NameSurrogate>
+      <Unique>1</Unique>
     </index>
-    <key id="660" parent="631">
+    <key id="663" parent="631">
       <ColNames>id</ColNames>
       <Primary>1</Primary>
     </key>
+    <key id="664" parent="631">
+      <ColNames>kind</ColNames>
+      <UnderlyingIndexName>sqlite_autoindex_strategy_kind_1</UnderlyingIndexName>
+    </key>
+    <column id="665" parent="632" name="id">
+      <Position>1</Position>
+      <StoredType>INTEGER|0s</StoredType>
+    </column>
+    <column id="666" parent="632" name="player_id">
+      <Position>2</Position>
+      <StoredType>INTEGER|0s</StoredType>
+    </column>
+    <column id="667" parent="632" name="strategy">
+      <Position>3</Position>
+      <StoredType>TEXT|0s</StoredType>
+    </column>
+    <column id="668" parent="632" name="prize">
+      <Position>4</Position>
+      <StoredType>TEXT|0s</StoredType>
+    </column>
+    <column id="669" parent="632" name="cnt">
+      <Position>5</Position>
+      <StoredType>INTEGER|0s</StoredType>
+    </column>
+    <column id="670" parent="632" name="payout">
+      <Position>6</Position>
+      <StoredType>INTEGER|0s</StoredType>
+    </column>
   </database-model>
 </dataSource>

@@ -5,8 +5,16 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="3a96d88c-224b-4a50-98da-0b29b5aaf32e" name="Changes" comment="add TSV reader and remove legacy scripts">
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources.local.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.local.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/44a715f6-42a4-480b-bec8-5e3fc340379a.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/44a715f6-42a4-480b-bec8-5e3fc340379a/storage_v2/_src_/schema/main.uQUzAA.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/data_sources_history.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources/data_sources_history.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/data_source_mapping.xml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/initialize.py" beforeDir="false" afterPath="$PROJECT_DIR$/initialize.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/note.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/note.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../rust/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../rust/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../rust/Cargo.lock" beforeDir="false" afterPath="$PROJECT_DIR$/../rust/Cargo.lock" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -15,7 +23,7 @@
   </component>
   <component name="DatabaseLocalColorSettings">
     <colors>
-      <entry key="44a715f6-42a4-480b-bec8-5e3fc340379a" value="" />
+      <entry key="bcd329f5-0d1d-43c8-a5f1-7e68a1a3f280" value="" />
     </colors>
   </component>
   <component name="EmbeddingIndexingInfo">
@@ -42,61 +50,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0871714791469003" />
-      <entry key="MS500" value="1.613867844509839" />
-      <entry key="S2" value="1.8944929998765274" />
-      <entry key="S5" value="2.308501699457259" />
-      <entry key="S10" value="3.3946983102436494" />
-      <entry key="S30" value="6.507162660468272" />
-      <entry key="S60" value="10.651069131681739" />
-      <entry key="M2" value="18.55788032265206" />
-      <entry key="M5" value="38.49414632749861" />
-      <entry key="M10" value="63.3061129594194" />
-      <entry key="M15" value="83.69020084562906" />
-      <entry key="M30" value="143.9634333653089" />
-      <entry key="H1" value="266.01977929508047" />
-      <entry key="H2" value="449.88251977251485" />
-      <entry key="H4" value="638.6529491890263" />
-      <entry key="D1" value="904.347660407248" />
-      <entry key="W1" value="965.2901175462673" />
+      <entry key="MS100" value="6.084740352902141E-39" />
+      <entry key="MS500" value="2.3110472663655252E-8" />
+      <entry key="S2" value="0.02156666450764533" />
+      <entry key="S5" value="0.6256149720357362" />
+      <entry key="S10" value="2.3777109017432325" />
+      <entry key="S30" value="6.674803882610767" />
+      <entry key="S60" value="9.09257524057507" />
+      <entry key="M2" value="12.305273872188906" />
+      <entry key="M5" value="23.612329371424156" />
+      <entry key="M10" value="41.54768005334978" />
+      <entry key="M15" value="53.82869916862256" />
+      <entry key="M30" value="73.39515487440883" />
+      <entry key="H1" value="107.47684636720366" />
+      <entry key="H2" value="229.5224514985314" />
+      <entry key="H4" value="477.9679943159345" />
+      <entry key="D1" value="1068.722797391234" />
+      <entry key="W1" value="1246.1620197509537" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="2.237005137026803E-6" />
-      <entry key="MS500" value="0.07474372829333789" />
-      <entry key="S2" value="0.6831770590516995" />
-      <entry key="S5" value="1.3515098359080173" />
-      <entry key="S10" value="1.9241302643102747" />
-      <entry key="S30" value="3.961428860449146" />
-      <entry key="S60" value="7.79018067776713" />
-      <entry key="M2" value="14.642411902194205" />
-      <entry key="M5" value="33.6581580698888" />
-      <entry key="M10" value="61.279234987428744" />
-      <entry key="M15" value="82.29412746495757" />
-      <entry key="M30" value="135.61257173814192" />
-      <entry key="H1" value="246.6380924693582" />
-      <entry key="H2" value="423.27083736859294" />
-      <entry key="H4" value="606.1999536118992" />
-      <entry key="D1" value="861.647280418006" />
-      <entry key="W1" value="919.7978349456101" />
+      <entry key="MS100" value="1.00000005638943" />
+      <entry key="MS500" value="1.0358025575874918" />
+      <entry key="S2" value="1.597964697610828" />
+      <entry key="S5" value="2.6687121497350477" />
+      <entry key="S10" value="4.220865314830615" />
+      <entry key="S30" value="7.912413631420211" />
+      <entry key="S60" value="10.223714177072354" />
+      <entry key="M2" value="14.09293134103976" />
+      <entry key="M5" value="28.734388896977322" />
+      <entry key="M10" value="50.00275317607978" />
+      <entry key="M15" value="63.88696604224766" />
+      <entry key="M30" value="85.38836823358838" />
+      <entry key="H1" value="121.08879334047278" />
+      <entry key="H2" value="243.8236635320754" />
+      <entry key="H4" value="489.8757273846613" />
+      <entry key="D1" value="1068.430254841913" />
+      <entry key="W1" value="1241.09105336582" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.28809727596027496" />
-      <entry key="MS500" value="1.1485228592629542" />
-      <entry key="S2" value="2.1935231906231496" />
-      <entry key="S5" value="3.3324944521261264" />
-      <entry key="S10" value="5.0395418838195" />
-      <entry key="S30" value="10.283109623757895" />
-      <entry key="S60" value="18.2863717654924" />
-      <entry key="M2" value="33.069518161657925" />
-      <entry key="M5" value="72.04635063748634" />
-      <entry key="M10" value="124.49459564950034" />
-      <entry key="M15" value="165.902066761434" />
-      <entry key="M30" value="279.5015616489526" />
-      <entry key="H1" value="512.5848551434188" />
-      <entry key="H2" value="873.0895754579321" />
-      <entry key="H4" value="1244.8072966033073" />
-      <entry key="D1" value="1765.9842101639608" />
-      <entry key="W1" value="1885.0863187760156" />
+      <entry key="MS100" value="0.0013340237874964792" />
+      <entry key="MS500" value="0.27610813137443807" />
+      <entry key="S2" value="1.1474130005413334" />
+      <entry key="S5" value="2.8716701761492365" />
+      <entry key="S10" value="6.173599100947434" />
+      <entry key="S30" value="14.252525402918232" />
+      <entry key="S60" value="19.090512295387285" />
+      <entry key="M2" value="26.251188308898264" />
+      <entry key="M5" value="52.21013990800419" />
+      <entry key="M10" value="91.28269248318708" />
+      <entry key="M15" value="117.32233707887306" />
+      <entry key="M30" value="158.17531893057014" />
+      <entry key="H1" value="227.85868135196216" />
+      <entry key="H2" value="472.7262518292414" />
+      <entry key="H4" value="967.408439233473" />
+      <entry key="D1" value="2137.0519095558457" />
+      <entry key="W1" value="2487.237680477259" />
     </decayedShown>
   </component>
   <component name="OptimizeOnSaveOptions">
@@ -123,14 +131,14 @@
     &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
     &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
     &quot;git-widget-placeholder&quot;: &quot;initial__devel&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/repo/japanese-jumbo-lottery-sim/py_office/data/15output_outcome.tsv&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/repo/japanese-jumbo-lottery-sim/py_office/data/15output_players.tsv&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
     &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
     &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
     &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;editor.preferences.completion.inline&quot;
+    &quot;settings.editor.selected.configurable&quot;: &quot;settings.sync&quot;
   },
   &quot;keyToStringList&quot;: {
     &quot;DatabaseDriversLRU&quot;: [
@@ -225,8 +233,8 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-PY-263.7307.329" />
-        <option value="bundled-python-sdk-9e1d95ea72ba-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.329" />
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-PY-263.7307.351" />
+        <option value="bundled-python-sdk-342d7f33e45b-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.351" />
       </set>
     </attachedChunks>
   </component>
@@ -250,6 +258,10 @@
       <workItem from="1795163604372" duration="11000" />
       <workItem from="1795164581937" duration="1771000" />
       <workItem from="1795420301580" duration="4480000" />
+      <workItem from="1796010418993" duration="3642000" />
+      <workItem from="1796026339104" duration="1789000" />
+      <workItem from="1796184384475" duration="2134000" />
+      <workItem from="1796201323635" duration="1535000" />
     </task>
     <task id="LOCAL-00001" summary="add SQLite data source config">
       <option name="closed" value="true" />

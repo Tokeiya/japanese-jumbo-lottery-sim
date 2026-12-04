@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
-  <component name="dataSourceStorageLocal" created-in="PY-263.7307.329">
-    <data-source name="SQLite" uuid="44a715f6-42a4-480b-bec8-5e3fc340379a">
+  <component name="dataSourceStorageLocal" created-in="PY-263.7307.351">
+    <data-source name="15million.sqlite" uuid="bcd329f5-0d1d-43c8-a5f1-7e68a1a3f280">
       <database-info product="SQLite" version="3.51.1" jdbc-version="4.2" driver-name="SQLite JDBC" driver-version="3.51.1.0" dbms="SQLITE" exact-version="3.51.1" exact-driver-version="3.51">
         <identifier-quote-string>&quot;</identifier-quote-string>
       </database-info>
