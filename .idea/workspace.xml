@@ -18,71 +18,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="d34400d5-b856-42fb-999b-36af20b9698b" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/pycharm/main.ipynb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/japanese-jumbo-lottery-sim.iml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_11_13_26,_5_00 PM_[Changes]/shelved.patch" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_11_13_26__5_00PM__Changes_.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_11_6_26,_8_18 PM_[Changes]/shelved.patch" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_11_6_26,_8_19 PM_[Changes]/shelved.patch" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_11_6_26__8_18PM__Changes_.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_11_6_26__8_19PM__Changes_.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_11_8_26,_11_37 AM_[Changes]/shelved.patch" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_11_8_26,_8_23 PM_[Changes]/shelved.patch" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_11_8_26__11_37AM__Changes_.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_11_8_26__8_23PM__Changes_.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Cargo.lock" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Cargo.toml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/driver/Cargo.toml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/driver/src/bin/annual.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/driver/src/bin/foo.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/driver/src/bin/valentain.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/driver/src/decimal_formatter.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/driver/src/formatter.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/driver/src/lib.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/driver/src/player.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/driver/src/random_store.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/driver/src/u32_formatter.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/implementation/Cargo.toml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/implementation/src/counter.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/implementation/src/counter/rack.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/implementation/src/counter/shelf.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/implementation/src/draw.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/implementation/src/draw/drawing_machine.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/implementation/src/draw/group.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/implementation/src/draw/number.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/implementation/src/draw/outcome.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/implementation/src/draw/payout.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/implementation/src/lib.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/implementation/src/lottery.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/implementation/src/lottery/dream_jumbo.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/implementation/src/lottery/dream_jumbo_mini.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/implementation/src/lottery/halloween_jumbo.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/implementation/src/lottery/halloween_jumbo_mini.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/implementation/src/lottery/spec.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/implementation/src/lottery/summer_jumbo.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/implementation/src/lottery/summer_jumbo_mini.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/implementation/src/lottery/summer_jumbo_premium.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/implementation/src/lottery/valentine.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/implementation/src/lottery/valentine_mini.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/implementation/src/lottery/year_end_jumbo.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/implementation/src/lottery/year_end_jumbo_mini.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/implementation/src/ticket.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/implementation/src/ticket/ticket.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/playground/Cargo.toml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/playground/src/bin/format.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/playground/src/bin/hash.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/playground/src/bin/main.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/playground/src/bin/mask.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/playground/src/bin/mod.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/playground/src/bin/ordering.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/playground/src/bin/range.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/playground/src/lib.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/rustfmt.toml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/rust/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/rust/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -99,10 +35,10 @@
     <commands />
     <urls />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "customColor": "",
-  "associatedIndex": 3
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 3
+}</component>
   <component name="ProjectId" id="3M3KyNtLP0x9LBU5R2LzaHc8Q1l" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -118,6 +54,7 @@
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "git-widget-placeholder": "initial__devel",
     "last_opened_file_path": "/mnt/wsl/repo/japanese-jumbo-lottery-sim/rust",
+    "nodejs_package_manager_path": "yarn",
     "org.rust.cargo.project.model.PROJECT_DISCOVERY": "true",
     "org.rust.cargo.project.model.impl.CargoExternalSystemProjectAware.subscribe.first.balloon": "",
     "org.rust.first.attach.projects": "true"
