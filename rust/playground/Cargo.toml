@@ -3,6 +3,9 @@ name = "playground"
 version = "0.1.0"
 edition = "2024"
 
+[dev-dependencies]
+mockall = "*"
+
 [dependencies]
 implementation = { path = "../implementation" }
 driver = { path = "../driver" }
@@ -10,4 +13,4 @@ rust_decimal = "*"
 overwrite-ring-buffer = "*"
 rayon = "*"
 rand = "*"
-dsv_writer = { git = "https://github.com/Tokeiya/dsv_writer.git" }
+dsv_writer = { git = "https://github.com/Tokeiya/dsv_writer.git", rev = "63a0f219e263b2193670fb22bf2c243f5fd78159" }
