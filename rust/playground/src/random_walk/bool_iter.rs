@@ -1,7 +1,7 @@
 use rand::Rng;
 pub struct BoolIter<R> {
 	rng: R,
-	cnt: usize,
+	cnt: u64,
 	buff: u64,
 }
 
@@ -26,7 +26,6 @@ impl<R: Rng> Iterator for BoolIter<R> {
 		self.cnt &= 0x3f;
 
 		if self.cnt == 0 {
-			dbg!("reset");
 			self.buff = self.rng.next_u64();
 		}
 
@@ -38,7 +37,7 @@ impl<R: Rng> Iterator for BoolIter<R> {
 mod test {
 	use super::*;
 	use mockall::{Sequence, mock};
-	use rand::{Rng, TryRng};
+	use rand::TryRng;
 	use std::convert::Infallible;
 
 	mock! {

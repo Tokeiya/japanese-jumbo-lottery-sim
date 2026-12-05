@@ -1,1 +1,1 @@
-pub mod bool_iter;
+pub mod random_walk;

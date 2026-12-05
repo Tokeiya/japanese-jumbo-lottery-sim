@@ -214,7 +214,7 @@ name = "driver"
 version = "0.3.0"
 dependencies = [
  "clap",
- "dsv_writer",
+ "dsv_writer 0.12.1",
  "implementation",
  "rand 0.10.4",
  "rayon",
@@ -225,6 +225,15 @@ dependencies = [
 name = "dsv_writer"
 version = "0.12.1"
 source = "git+https://github.com/Tokeiya/dsv_writer.git?rev=63a0f219e263b2193670fb22bf2c243f5fd78159#63a0f219e263b2193670fb22bf2c243f5fd78159"
+dependencies = [
+ "futures",
+ "thiserror",
+]
+
+[[package]]
+name = "dsv_writer"
+version = "0.15.1"
+source = "git+https://github.com/Tokeiya/dsv_writer.git#28200709a651f60b579a0cdc222e650c3feffe85"
 dependencies = [
  "futures",
  "thiserror",
@@ -496,8 +505,7 @@ checksum = "f120c8d5021b34abd2f2ffd7ee96687cbcd6c54a3e68d86b6169f4a5cd480ffe"
 name = "playground"
 version = "0.1.0"
 dependencies = [
- "driver",
- "dsv_writer",
+ "dsv_writer 0.15.1",
  "implementation",
  "mockall",
  "overwrite-ring-buffer",
