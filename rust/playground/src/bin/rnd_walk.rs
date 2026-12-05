@@ -8,6 +8,7 @@ use std::sync::Arc;
 use std::sync::atomic::AtomicUsize;
 use std::sync::atomic::{AtomicBool, Ordering};
 use std::sync::mpsc::SyncSender;
+use std::thread::JoinHandle;
 
 fn thread_proc(
 	tx: SyncSender<Record>,
@@ -101,11 +102,15 @@ fn main() {
 		c.store(true, Ordering::Relaxed);
 	});
 
-	let tx = share.tx();
-	let t = max_travel.clone();
-	let c = canceller.clone();
-	let proc_handle = spawn(move || thread_proc(tx, 1, t, c));
+	let proc_handles: Vec<JoinHandle<()>> = (0..4u8)
+		.map(|id| {
+			let tx = share.tx();
+			let t = max_travel.clone();
+			let c = canceller.clone();
+			spawn(move || thread_proc(tx, id, t, c))
+		})
+		.collect();
 
 	input_handle.join().unwrap();
-	proc_handle.join().unwrap();
+	proc_handles.into_iter().for_each(|h| h.join().unwrap());
 }

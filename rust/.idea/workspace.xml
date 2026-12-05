@@ -17,15 +17,8 @@
     </cargoProject>
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="2268c769-96bb-4645-a0b2-2a826b3c14e4" name="Changes" comment="add bool iter">
-      <change afterPath="$PROJECT_DIR$/playground/src/random_walk.rs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/playground/src/random_walk/record.rs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Cargo.lock" beforeDir="false" afterPath="$PROJECT_DIR$/Cargo.lock" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/playground/Cargo.toml" beforeDir="false" afterPath="$PROJECT_DIR$/playground/Cargo.toml" afterDir="false" />
+    <list default="true" id="2268c769-96bb-4645-a0b2-2a826b3c14e4" name="Changes" comment="add random walk driver">
       <change beforePath="$PROJECT_DIR$/playground/src/bin/rnd_walk.rs" beforeDir="false" afterPath="$PROJECT_DIR$/playground/src/bin/rnd_walk.rs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/playground/src/bool_iter.rs" beforeDir="false" afterPath="$PROJECT_DIR$/playground/src/random_walk/bool_iter.rs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/playground/src/lib.rs" beforeDir="false" afterPath="$PROJECT_DIR$/playground/src/lib.rs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -60,61 +53,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.597066913394134E-8" />
-      <entry key="MS500" value="0.028666388333564424" />
-      <entry key="S2" value="1.1779260682034283" />
-      <entry key="S5" value="4.720496285706116" />
-      <entry key="S10" value="9.47152090630332" />
-      <entry key="S30" value="17.48002120826352" />
-      <entry key="S60" value="21.268892978920523" />
-      <entry key="M2" value="25.647927228748458" />
-      <entry key="M5" value="44.19003338611614" />
-      <entry key="M10" value="77.18336313451125" />
-      <entry key="M15" value="107.45555003124643" />
-      <entry key="M30" value="189.03236964105645" />
-      <entry key="H1" value="341.5389056445528" />
-      <entry key="H2" value="645.6967897652603" />
-      <entry key="H4" value="1258.9334169757499" />
-      <entry key="D1" value="4370.227485150675" />
-      <entry key="W1" value="6126.625806687967" />
+      <entry key="MS100" value="5.619709478669807E-5" />
+      <entry key="MS500" value="0.17317736279325194" />
+      <entry key="S2" value="1.1424216601544301" />
+      <entry key="S5" value="2.5077233055784607" />
+      <entry key="S10" value="4.04259232597827" />
+      <entry key="S30" value="7.804876850501626" />
+      <entry key="S60" value="13.906894214408355" />
+      <entry key="M2" value="24.627592503739844" />
+      <entry key="M5" value="49.269152067271456" />
+      <entry key="M10" value="84.86943711973083" />
+      <entry key="M15" value="116.72608760571886" />
+      <entry key="M30" value="201.05484047806104" />
+      <entry key="H1" value="355.6451811500381" />
+      <entry key="H2" value="660.911171655736" />
+      <entry key="H4" value="1274.6420367545647" />
+      <entry key="D1" value="4393.647808713908" />
+      <entry key="W1" value="6158.506357340898" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.000013544076575" />
-      <entry key="S2" value="1.064436535684454" />
-      <entry key="S5" value="1.4332732947732811" />
-      <entry key="S10" value="1.8985112856131101" />
-      <entry key="S30" value="2.5214687598300127" />
-      <entry key="S60" value="2.848685739679392" />
-      <entry key="M2" value="4.334331826880213" />
-      <entry key="M5" value="13.880477286449038" />
-      <entry key="M10" value="29.568213508065632" />
-      <entry key="M15" value="42.85793698151725" />
-      <entry key="M30" value="77.1454783345023" />
-      <entry key="H1" value="135.08622011043653" />
-      <entry key="H2" value="233.09689644037456" />
-      <entry key="H4" value="418.94552857234635" />
-      <entry key="D1" value="1438.568075314081" />
-      <entry key="W1" value="2044.3061782147645" />
+      <entry key="MS100" value="1.000000000000042" />
+      <entry key="MS500" value="1.002110803496306" />
+      <entry key="S2" value="1.229800342994278" />
+      <entry key="S5" value="1.8883394436872303" />
+      <entry key="S10" value="2.8428353188647626" />
+      <entry key="S30" value="4.722841661795455" />
+      <entry key="S60" value="6.109697440425541" />
+      <entry key="M2" value="7.930492541211589" />
+      <entry key="M5" value="15.077533297003049" />
+      <entry key="M10" value="29.43360182342829" />
+      <entry key="M15" value="42.68160112103844" />
+      <entry key="M30" value="77.54083879164502" />
+      <entry key="H1" value="136.39450308922068" />
+      <entry key="H2" value="235.39310056093228" />
+      <entry key="H4" value="421.8930409007329" />
+      <entry key="D1" value="1444.091181020678" />
+      <entry key="W1" value="2052.5997968102893" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.0023226701732706784" />
-      <entry key="MS500" value="0.30603702890907847" />
-      <entry key="S2" value="1.8471247730215226" />
-      <entry key="S5" value="5.893340503206015" />
-      <entry key="S10" value="11.17974479749633" />
-      <entry key="S30" value="19.899851994084997" />
-      <entry key="S60" value="24.05577151705516" />
-      <entry key="M2" value="29.937877841375187" />
-      <entry key="M5" value="58.018311198746794" />
-      <entry key="M10" value="106.6872045114421" />
-      <entry key="M15" value="150.24404546546938" />
-      <entry key="M30" value="266.1063707474994" />
-      <entry key="H1" value="476.55842656446185" />
-      <entry key="H2" value="878.7340389752135" />
-      <entry key="H4" value="1677.8238275160481" />
-      <entry key="D1" value="5808.762864494758" />
-      <entry key="W1" value="8170.925306702022" />
+      <entry key="MS100" value="0.0033538338561380286" />
+      <entry key="MS500" value="0.38302378539785376" />
+      <entry key="S2" value="1.752552916082957" />
+      <entry key="S5" value="3.799679982950339" />
+      <entry key="S10" value="6.3452057201263" />
+      <entry key="S30" value="12.189983209102397" />
+      <entry key="S60" value="19.79162716230798" />
+      <entry key="M2" value="32.41375998362519" />
+      <entry key="M5" value="64.25699266807436" />
+      <entry key="M10" value="114.22386440592307" />
+      <entry key="M15" value="159.32969060759456" />
+      <entry key="M30" value="278.5203269379068" />
+      <entry key="H1" value="491.9708307292856" />
+      <entry key="H2" value="896.2433579655528" />
+      <entry key="H4" value="1696.4792631730493" />
+      <entry key="D1" value="5837.706123804206" />
+      <entry key="W1" value="8211.099442684535" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -413,7 +406,6 @@
     <option name="version" value="3" />
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Implement u32 thousands separator formatting with test" />
     <MESSAGE value="Handle multiple First prizes; update Jumbo specs and drivers" />
     <MESSAGE value="Fix Year End Jumbo Third prizes; update Valentine driver" />
     <MESSAGE value="Add playground hash and ordering examples" />
@@ -438,7 +430,8 @@
     <MESSAGE value="add grp no overlap driver bin" />
     <MESSAGE value="add env batch year args to driver" />
     <MESSAGE value="add bool iter" />
-    <option name="LAST_COMMIT_MESSAGE" value="add bool iter" />
+    <MESSAGE value="add random walk driver" />
+    <option name="LAST_COMMIT_MESSAGE" value="add random walk driver" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
