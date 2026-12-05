@@ -17,13 +17,9 @@
     </cargoProject>
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="2268c769-96bb-4645-a0b2-2a826b3c14e4" name="Changes" comment="add env batch year args to driver">
-      <change afterPath="$PROJECT_DIR$/playground/src/bool_iter.rs" afterDir="false" />
+    <list default="true" id="2268c769-96bb-4645-a0b2-2a826b3c14e4" name="Changes" comment="add bool iter">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Cargo.lock" beforeDir="false" afterPath="$PROJECT_DIR$/Cargo.lock" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/driver/Cargo.toml" beforeDir="false" afterPath="$PROJECT_DIR$/driver/Cargo.toml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/playground/Cargo.toml" beforeDir="false" afterPath="$PROJECT_DIR$/playground/Cargo.toml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/playground/src/lib.rs" beforeDir="false" afterPath="$PROJECT_DIR$/playground/src/lib.rs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/playground/src/bool_iter.rs" beforeDir="false" afterPath="$PROJECT_DIR$/playground/src/bool_iter.rs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -59,60 +55,60 @@
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000000422432578" />
-      <entry key="S2" value="1.0209521712186864" />
-      <entry key="S5" value="1.4299082262438099" />
-      <entry key="S10" value="2.280937577736045" />
-      <entry key="S30" value="3.7225222050019537" />
-      <entry key="S60" value="4.30406575769471" />
-      <entry key="M2" value="4.910565338287103" />
-      <entry key="M5" value="9.127545349787143" />
-      <entry key="M10" value="22.23814013052352" />
-      <entry key="M15" value="40.00981025178379" />
-      <entry key="M30" value="107.12035032064883" />
-      <entry key="H1" value="261.27006265733394" />
-      <entry key="H2" value="570.8978938454759" />
-      <entry key="H4" value="1188.667982722742" />
-      <entry key="D1" value="4164.495348479477" />
-      <entry key="W1" value="5767.735519331867" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0000000000154556" />
+      <entry key="S10" value="1.0000087899438754" />
+      <entry key="S30" value="1.0604947174252648" />
+      <entry key="S60" value="1.5895904740567228" />
+      <entry key="M2" value="3.5521234787751523" />
+      <entry key="M5" value="11.460860566973102" />
+      <entry key="M10" value="25.457711745139513" />
+      <entry key="M15" value="41.93975643812472" />
+      <entry key="M30" value="104.44815391071899" />
+      <entry key="H1" value="253.55777929368426" />
+      <entry key="H2" value="560.3599829730659" />
+      <entry key="H4" value="1176.700461006062" />
+      <entry key="D1" value="4167.863900816057" />
+      <entry key="W1" value="5788.451302975207" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.8932297768791226E-16" />
-      <entry key="MS500" value="7.170511152460806E-4" />
-      <entry key="S2" value="0.18424626968748403" />
-      <entry key="S5" value="0.6964656272885653" />
-      <entry key="S10" value="1.1563547671998404" />
-      <entry key="S30" value="1.6583207001204545" />
-      <entry key="S60" value="1.8261562928882433" />
-      <entry key="M2" value="2.1772313714139524" />
-      <entry key="M5" value="5.516729210031495" />
-      <entry key="M10" value="13.835866790715643" />
-      <entry key="M15" value="22.448971917429716" />
-      <entry key="M30" value="46.786086342407074" />
-      <entry key="H1" value="91.98772957116924" />
-      <entry key="H2" value="177.22603506383112" />
-      <entry key="H4" value="356.5989629970038" />
-      <entry key="D1" value="1333.873275225584" />
-      <entry key="W1" value="1889.9364135561027" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="2.027439700576029E-116" />
+      <entry key="S2" value="1.1932652313885568E-29" />
+      <entry key="S5" value="2.6958442315786344E-12" />
+      <entry key="S10" value="1.641902625638125E-6" />
+      <entry key="S30" value="0.01183209772776381" />
+      <entry key="S60" value="0.13668186928276724" />
+      <entry key="M2" value="1.1621213816219338" />
+      <entry key="M5" value="7.808781668622878" />
+      <entry key="M10" value="19.030306747180617" />
+      <entry key="M15" value="29.14055450324538" />
+      <entry key="M30" value="55.75020695967849" />
+      <entry key="H1" value="102.72793823915356" />
+      <entry key="H2" value="189.25168837788573" />
+      <entry key="H4" value="369.02507786959984" />
+      <entry key="D1" value="1350.865119020224" />
+      <entry key="W1" value="1912.5212803945003" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.07748173124618665" />
-      <entry key="MS500" value="0.5998227831520414" />
-      <entry key="S2" value="1.0397136053904603" />
-      <entry key="S5" value="1.9870023805495873" />
-      <entry key="S10" value="3.325813986925064" />
-      <entry key="S30" value="5.325742108087052" />
-      <entry key="S60" value="6.099408223668599" />
-      <entry key="M2" value="7.069313746535675" />
-      <entry key="M5" value="14.621179736093021" />
-      <entry key="M10" value="36.03596744699373" />
-      <entry key="M15" value="62.41358111596277" />
-      <entry key="M30" value="153.85626077117365" />
-      <entry key="H1" value="353.20828043195286" />
-      <entry key="H2" value="748.0759024570917" />
-      <entry key="H4" value="1545.2182936745521" />
-      <entry key="D1" value="5498.337921635351" />
-      <entry key="W1" value="7657.665701760876" />
+      <entry key="MS100" value="0.10153154954452946" />
+      <entry key="MS500" value="0.63287829698514" />
+      <entry key="S2" value="0.8919285194200927" />
+      <entry key="S5" value="0.9552829364002728" />
+      <entry key="S10" value="0.9773961006765345" />
+      <entry key="S30" value="1.0644926253451696" />
+      <entry key="S60" value="1.720806546585071" />
+      <entry key="M2" value="4.702922927768977" />
+      <entry key="M5" value="19.24061156947576" />
+      <entry key="M10" value="44.44742015105414" />
+      <entry key="M15" value="71.03414476858215" />
+      <entry key="M30" value="160.14761508335735" />
+      <entry key="H1" value="356.23551258413954" />
+      <entry key="H2" value="749.5631155190237" />
+      <entry key="H4" value="1545.6766160386828" />
+      <entry key="D1" value="5518.698176220348" />
+      <entry key="W1" value="7700.966313783151" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -368,7 +364,6 @@
     <option name="version" value="3" />
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="add" />
     <MESSAGE value="Implement u32 thousands separator formatting with test" />
     <MESSAGE value="Handle multiple First prizes; update Jumbo specs and drivers" />
     <MESSAGE value="Fix Year End Jumbo Third prizes; update Valentine driver" />
@@ -393,7 +388,8 @@
     <MESSAGE value="add grp survey iteration arg" />
     <MESSAGE value="add grp no overlap driver bin" />
     <MESSAGE value="add env batch year args to driver" />
-    <option name="LAST_COMMIT_MESSAGE" value="add env batch year args to driver" />
+    <MESSAGE value="add bool iter" />
+    <option name="LAST_COMMIT_MESSAGE" value="add bool iter" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
@@ -406,6 +402,11 @@
           <url>file://$PROJECT_DIR$/implementation/src/counter/shelf.rs</url>
           <line>91</line>
           <option name="timeStamp" value="6" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
+          <url>file://$PROJECT_DIR$/playground/src/bool_iter.rs</url>
+          <line>68</line>
+          <option name="timeStamp" value="16" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>

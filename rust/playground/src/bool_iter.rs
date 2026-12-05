@@ -20,15 +20,17 @@ impl<R: Rng> Iterator for BoolIter<R> {
 	type Item = bool;
 
 	fn next(&mut self) -> Option<Self::Item> {
+		let ret = Some(self.buff & 0x01 == 0x01);
 		self.cnt += 1;
+		self.buff >>= 1;
 		self.cnt &= 0x3f;
 
 		if self.cnt == 0 {
+			dbg!("reset");
 			self.buff = self.rng.next_u64();
 		}
 
-		self.buff >>= 1;
-		Some(self.buff & 0x01 == 0x01)
+		ret
 	}
 }
 
@@ -75,6 +77,11 @@ mod test {
 			.in_sequence(&mut seq)
 			.times(1)
 			.return_const(Ok(2));
+
+		rng.expect_try_next_u64()
+			.in_sequence(&mut seq)
+			.times(1)
+			.return_const(Ok(4));
 
 		let mut fixture: BoolIter<_> = rng.into();
 
